@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Сборка приложения
+build/
+dist/
+*.spec
+
+# Сгенерированные иконки
+logo.ico
+logo.png
+
+# Секреты и личные данные: никогда не загружай их на GitHub
+launcher_config.json
+*.key
+.env
